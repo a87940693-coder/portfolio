@@ -1,0 +1,192 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+overflow-x:hidden;
+}
+
+/* Navbar */
+
+.navbar{
+background:rgba(0,0,0,.85);
+backdrop-filter:blur(15px);
+padding:15px 0;
+}
+
+.navbar-brand{
+font-size:1.5rem;
+color:#00d4ff !important;
+}
+
+.nav-link{
+color:white !important;
+margin-left:15px;
+transition:.3s;
+}
+
+.nav-link:hover{
+color:#00d4ff !important;
+}
+
+/* Hero */
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+background:linear-gradient(
+135deg,
+#050505,
+#111827,
+#0a0a0a
+);
+}
+
+.profile{
+width:280px;
+height:280px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #00d4ff;
+box-shadow:0 0 30px rgba(0,212,255,.4);
+transition:.5s;
+}
+
+.profile:hover{
+transform:scale(1.05);
+box-shadow:0 0 50px rgba(0,212,255,.8);
+}
+
+.glow{
+color:#00d4ff;
+}
+
+.typing{
+color:#00d4ff;
+font-weight:600;
+margin-top:10px;
+min-height:40px;
+}
+
+/* Buttons */
+
+.btn-custom{
+background:#00d4ff;
+color:black;
+font-weight:bold;
+padding:12px 25px;
+border-radius:30px;
+border:none;
+transition:.3s;
+}
+
+.btn-custom:hover{
+transform:translateY(-3px);
+background:white;
+}
+
+/* Sections */
+
+section{
+padding:100px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+color:#00d4ff;
+font-weight:bold;
+font-size:2rem;
+}
+
+/* Cards */
+
+.card-box{
+background:rgba(17,24,39,.9);
+padding:25px;
+border-radius:20px;
+border:1px solid rgba(255,255,255,.1);
+transition:.4s;
+height:100%;
+}
+
+.card-box:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(0,212,255,.3);
+}
+
+/* Skills */
+
+.skill{
+display:inline-block;
+padding:10px 20px;
+margin:10px;
+background:#00d4ff;
+color:black;
+font-weight:bold;
+border-radius:30px;
+transition:.3s;
+}
+
+.skill:hover{
+transform:scale(1.1);
+}
+
+/* Contact Links */
+
+#contact a{
+text-decoration:none;
+}
+
+/* Footer */
+
+footer{
+background:#050505;
+padding:25px;
+text-align:center;
+border-top:1px solid rgba(255,255,255,.1);
+}
+
+/* Animation */
+
+.fade-up{
+opacity:0;
+transform:translateY(40px);
+transition:all .8s ease;
+}
+
+.fade-up.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.profile{
+width:220px;
+height:220px;
+margin-bottom:30px;
+}
+
+.hero{
+text-align:center;
+}
+
+.display-3{
+font-size:2.5rem;
+}
+
+.section-title{
+font-size:1.8rem;
+}
+
+}
